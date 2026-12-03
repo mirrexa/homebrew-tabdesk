@@ -1,6 +1,6 @@
 cask "tabdesk-host" do
   version "0.1.156"
-  sha256 "34426d26e4f97b259f993ed6a02f8cdc86c39f100dc07f013b99f447c1cc269b"
+  sha256 "f098d93fa1a7a0709d84e3fbff89a67240ce2471227dfd1c8089e7eeedba2e7b"
 
   url "https://tabdesk.worksentials.com/downloads/TabDeskHost-#{version}.pkg"
   name "TabDesk Host"
