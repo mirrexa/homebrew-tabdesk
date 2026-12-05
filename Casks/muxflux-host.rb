@@ -1,5 +1,6 @@
 cask "muxflux-host" do
   version "0.2.0"
+  conflicts_with cask: "tabdesk-host"
   sha256 "59266f09f8f66ce7a0078e197d54a609dc38cb673558105fb9f5886d455b29f6"
 
   url "https://muxflux.worksentials.com/downloads/MuxFluxHost-#{version}.pkg"
