@@ -1,6 +1,6 @@
 cask "muxflux-host" do
-  version "0.2.1"
-  sha256 "d1aaeb171bc0290095dbceb5113149d9950555b0919c12cf42652bc2b0f32ed0"
+  version "0.2.0"
+  sha256 "59266f09f8f66ce7a0078e197d54a609dc38cb673558105fb9f5886d455b29f6"
 
   url "https://muxflux.worksentials.com/downloads/MuxFluxHost-#{version}.pkg"
   name "MuxFlux Host"
